@@ -6,7 +6,7 @@ This guide will help you add new blog articles to your portfolio website without
 
 ## 📁 File You Need to Edit
 
-You only need to edit **ONE file** to add new blog articles:
+# You only need to edit **ONE file** to add new blog articles:
 - `src/pages/Blog.jsx`
 
 ---

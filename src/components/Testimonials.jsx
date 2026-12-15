@@ -66,13 +66,13 @@ const Testimonials = () => {
 
         <div className="relative max-w-4xl mx-auto">
           <div className="flex items-center justify-between absolute top-1/2 -translate-y-1/2 w-full -z-0 px-4 md:-mx-12">
-            <button 
+            <button
               onClick={prev}
               className="p-2 rounded-full bg-slate-800/50 border border-slate-700 text-white hover:bg-cyan-500/20 hover:border-cyan-500/50 transition-all z-20"
             >
               <ChevronLeft size={24} />
             </button>
-            <button 
+            <button
               onClick={next}
               className="p-2 rounded-full bg-slate-800/50 border border-slate-700 text-white hover:bg-cyan-500/20 hover:border-cyan-500/50 transition-all z-20"
             >
@@ -98,9 +98,9 @@ const Testimonials = () => {
                       <div className="flex flex-col md:flex-row items-center gap-6">
                         <div className="relative">
                           <div className="w-20 h-20 rounded-full overflow-hidden border-2 border-cyan-500/50 ring-4 ring-cyan-500/10">
-                            <img 
-                              src={testimonials[currentIndex].image} 
-                              alt={testimonials[currentIndex].name} 
+                            <img
+                              src={testimonials[currentIndex].image}
+                              alt={testimonials[currentIndex].name}
                               className="w-full h-full object-cover"
                             />
                           </div>

@@ -20,16 +20,16 @@ const Projects = () => {
     {
       title: 'E-Commerce Platform',
       description: 'Full-stack e-commerce solution with modern UI',
-      image: '/image/ChatGPT Image Dec 2, 2025, 05_34_28 PM.png',
+      image: '/image/E-Commerce.png',
       color: 'cyan',
       github: 'https://github.com/45Eshant123/E-Commerce-.git'
     },
     {
-      title: 'AI Dashboard',
-      description: 'Data visualization dashboard with AI insights',
-      image: '/image/cards/ai poered web application.png',
+      title: 'JarvisXo AI assistant',
+      description: 'AI-powered virtual assistant for productivity and automation',
+      image: '/image/cards/jarvis.png',
       color: 'blue',
-      // No github link provided for this one, will handle gracefully
+      github: 'https://github.com/45Eshant123/jarvisxo.git'
     }
   ];
 
