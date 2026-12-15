@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Star, Quote, ChevronLeft, ChevronRight } from 'lucide-react';
+import { Star, StarHalf, Quote, ChevronLeft, ChevronRight } from 'lucide-react';
 import ElectricBorder from '@/components/ElectricBorder';
 
 const Testimonials = () => {
@@ -8,25 +8,25 @@ const Testimonials = () => {
 
   const testimonials = [
     {
-      name: "Sachin Kumar Gupta",
+      name: "Sachin Verma",
       role: "CU-CSE, Engineering Student",
       content: "The 3D interactive elements completely transformed our user engagement metrics. Absolutely stunning work.",
       rating: 5,
-      image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&q=80&w=150&h=150"
-    },
-    {
-      name: "Sachin Verma",
-      role: "CU-CSE, Engineering Student",
-      content: "Incredible attention to detail. The animations are buttery smooth and the performance is outstanding.",
-      rating: 5,
-      image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&q=80&w=150&h=150"
+      image: "/image/clients/sachin.png"
     },
     {
       name: "Vineet Kumar",
       role: "CU-CSE, Engineering Student",
+      content: "Incredible attention to detail. The animations are buttery smooth and the performance is outstanding.",
+      rating: 4.5,
+      image: "/image/clients/vineet.png"
+    },
+    {
+      name: "Tushar",
+      role: "CU-CSE, Engineering Student",
       content: "A perfect blend of creative artistry and technical engineering. Highly recommended for premium web projects.",
-      rating: 5,
-      image: "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&fit=crop&q=80&w=150&h=150"
+      rating: 4,
+      image: "/image/clients/tushar.png"
     }
   ];
 
@@ -108,9 +108,12 @@ const Testimonials = () => {
                         
                         <div className="flex-1 text-center md:text-left">
                           <div className="flex justify-center md:justify-start gap-1 mb-2">
-                            {[...Array(testimonials[currentIndex].rating)].map((_, i) => (
+                            {Array.from({ length: Math.floor(testimonials[currentIndex].rating) }, (_, i) => (
                               <Star key={i} size={16} className="fill-yellow-500 text-yellow-500" />
                             ))}
+                            {testimonials[currentIndex].rating % 1 >= 0.5 && (
+                              <StarHalf size={16} className="fill-yellow-500 text-yellow-500" />
+                            )}
                           </div>
                           <p className="text-gray-300 text-lg italic mb-4 leading-relaxed">
                             "{testimonials[currentIndex].content}"
